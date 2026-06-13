@@ -1,0 +1,7 @@
+COMANDI iperf:
+h1:	# iperf -c 10.0.0.3 -t 200 -p 50006 -b 100M -u -i 5
+h2:	# iperf -c 10.0.0.3 -t 200  -l 16000 -w 64000 -i 5
+h3(con h1):	# iperf -s -u -p 50006 -i 5
+h3(con h2):	# iperf -s -i 5
+
+COLORE ROSSO RESET TCP, NERO BAD TCP(CON ERRORI)

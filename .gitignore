@@ -1,0 +1,28 @@
+# Sistema / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+env/
+venv/
+.venv/
+
+# Java / build
+*.class
+bin/
+target/
+build/
+
+# Versioning e file temporanei
+.svn/
+~$*
+~WRL*.tmp
+*.tmp
